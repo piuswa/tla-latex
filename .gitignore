@@ -1,0 +1,7 @@
+*_tla.tex
+*_tla_new.*
+*.aux
+*.log
+*.fdb_latexmk
+*.fls
+*.synctex.gz
