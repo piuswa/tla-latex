@@ -2,7 +2,7 @@
 
 A single `latexmkrc` file that lets you write TLA+ directly in your LaTeX paper
 inside `\begin{tla} ... \end{tla}` blocks, and have it pretty-printed by
-[TLATeX](https://lamport.azurewebsites.net/tla/tla2tex.html) every time you
+[TLATeX](https://lamport.org/tla/tools.html) every time you
 build. You keep running plain `latexmk`, or just hit save in VS Code.
 
 Your source file is **never modified**. The typeset TLA+ goes into a generated
@@ -320,6 +320,10 @@ Next == x' = x + 1
 
 Each `\begin{tla}` must be on its own line (indentation is fine). Write plain
 ASCII TLA+ inside the block. TLATeX takes care of the symbols and alignment.
+
+For everything else you can do in these blocks, such as PlusCal (`pcal`
+environments), shaded comments, or blocks TLATeX should skip (`notla`), see
+[TLATeX's manual for LaTeX documents](https://lamport.org/tla/texinfo.txt).
 
 ## Usage
 
